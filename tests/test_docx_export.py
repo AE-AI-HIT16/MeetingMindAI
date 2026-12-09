@@ -18,7 +18,7 @@ from meetasr.export.service import MissingExportDependency
 
 
 docx = pytest.importorskip("docx")
-pytest.importorskip("docxtpl")
+pytest.importorskip("docform")
 pytest.importorskip("docxcompose")
 
 
