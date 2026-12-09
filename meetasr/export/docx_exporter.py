@@ -38,7 +38,7 @@ def _markdown_body(markdown: str) -> str:
 def _load_docx_template_class():
     """Load optional DOCX dependencies only when DOCX export is requested."""
     try:
-        from docxtpl import DocxTemplate
+        from docform import DocxTemplate
     except (ImportError, ModuleNotFoundError) as exc:
         raise MissingExportDependency(
             "DOCX export requires python-docx and docxtpl. "
